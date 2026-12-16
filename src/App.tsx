@@ -16,6 +16,8 @@ import ContactPage from './pages/ContactPage'
 import CCALogo from './components/CCALogo'
 import LiveSearch from './components/LiveSearch'
 import type { SearchItem } from './components/LiveSearch'
+import ChurchAssistantWidget from './components/ChurchAssistantWidget'
+
 /* =========================================================
    TYPES
 ========================================================= */
@@ -1720,6 +1722,7 @@ export default function App() {
         {/* FALLBACK */}
         <Route path="*" element={<HomePage />} />
       </Routes>
+      <ChurchAssistantWidget />
     </BrowserRouter>
   )
 }
